@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.11.0] - 2026-12-06
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-central-publishing-maven-plugin**: 0.25.0 → 0.26.0 (minor)
+
 ## [1.10.0] - 2026-12-03
 
 ### Dependencies
