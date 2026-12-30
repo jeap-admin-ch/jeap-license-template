@@ -1,8 +1,8 @@
 publiccodeYmlVersion: 0.4.0
 name: jeap-license-template
 applicationSuite: jEAP
-softwareVersion: 1.23.0
-releaseDate: 2026-12-27
+softwareVersion: 1.24.0
+releaseDate: 2026-12-30
 url: "https://github.com/jeap-admin-ch/jeap-license-template.git"
 landingURL: "https://github.com/jeap-admin-ch/jeap"
 platforms:
