@@ -6,3 +6,7 @@ target/
 *.log
 
 .DS_Store
+
+# Maven wrapper: only-script, no jar, no mvnw.cmd
+.mvn/wrapper/maven-wrapper.jar
+mvnw.cmd
